@@ -69,11 +69,6 @@ export default function App() {
               <div className="rotate-[-90deg] origin-left whitespace-nowrap">MOHAMMED ALMARZOOQ</div>
               <div className="rotate-[-90deg] origin-left whitespace-nowrap">EST. 2026</div>
             </div>
-            
-            <div className="fixed right-8 top-1/2 -translate-y-1/2 hidden xl:flex flex-col gap-32 text-[10px] text-muted tracking-[0.25em] font-medium z-40 select-none pointer-events-none opacity-60">
-              <div className="rotate-[90deg] origin-right whitespace-nowrap">AVAILABLE FOR PROJECTS</div>
-              <div className="rotate-[90deg] origin-right whitespace-nowrap">SAUDI ARABIA</div>
-            </div>
 
             {/* Main Landing Section */}
             <Hero />
