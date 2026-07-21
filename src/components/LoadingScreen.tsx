@@ -69,10 +69,10 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
           <AnimatePresence mode="wait">
             <motion.span
               key={wordIndex}
-              initial={{ y: 40, opacity: 0, filter: "blur(4px)" }}
-              animate={{ y: 0, opacity: 0.8, filter: "blur(0px)" }}
-              exit={{ y: -40, opacity: 0, filter: "blur(4px)" }}
-              transition={{ duration: 0.4, ease: [0.215, 0.61, 0.355, 1] }}
+              initial={{ y: 30, opacity: 0 }}
+              animate={{ y: 0, opacity: 0.9 }}
+              exit={{ y: -30, opacity: 0 }}
+              transition={{ duration: 0.35, ease: [0.215, 0.61, 0.355, 1] }}
               className="text-4xl md:text-6xl lg:text-7xl font-display italic text-text-primary text-center tracking-widest uppercase font-semibold"
             >
               {words[wordIndex]}

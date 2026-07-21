@@ -55,8 +55,8 @@ export default function App() {
 
             {/* Background Atmosphere */}
             <div className="absolute inset-0 pointer-events-none overflow-hidden -z-30">
-              <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] bg-[#4E85BF]/10 blur-[120px] rounded-full" />
-              <div className="absolute bottom-[20%] right-[-10%] w-[50vw] h-[50vw] bg-[#89AACC]/5 blur-[100px] rounded-full" />
+              <div className="absolute top-[-10%] left-[-10%] w-[60vw] h-[60vw] bg-[radial-gradient(circle,rgba(78,133,191,0.12)_0%,transparent_70%)] rounded-full gpu-accelerated" />
+              <div className="absolute bottom-[20%] right-[-10%] w-[50vw] h-[50vw] bg-[radial-gradient(circle,rgba(137,170,204,0.08)_0%,transparent_70%)] rounded-full gpu-accelerated" />
             </div>
 
             {/* Side Badges customized for Mohammed Almarzooq */}

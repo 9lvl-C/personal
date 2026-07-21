@@ -36,9 +36,9 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
       
       {/* Premium Cyber-Security Grid & Ambient Glowing Nodes (Highly Performant) */}
       <div className="absolute inset-0 overflow-hidden -z-20 bg-[#060606] select-none pointer-events-none">
-        {/* Glowing Ambient Core (Cyber Blue/Red Flipped) */}
-        <div className="absolute bottom-1/4 right-1/3 w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] rounded-full bg-[#4E85BF]/8 blur-[100px] animate-pulse-slow" />
-        <div className="absolute top-1/4 left-1/4 w-[45vw] h-[45vw] max-w-[450px] max-h-[450px] rounded-full bg-red-500/3 blur-[90px] animate-float-slow" />
+        {/* Glowing Ambient Core */}
+        <div className="absolute bottom-1/4 right-1/3 w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] rounded-full bg-[radial-gradient(circle,rgba(78,133,191,0.12)_0%,transparent_70%)] animate-pulse-slow gpu-accelerated" />
+        <div className="absolute top-1/4 left-1/4 w-[45vw] h-[45vw] max-w-[450px] max-h-[450px] rounded-full bg-[radial-gradient(circle,rgba(239,68,68,0.06)_0%,transparent_70%)] animate-float-slow gpu-accelerated" />
         
         {/* Tech Cyber Grid Pattern */}
         <div 
@@ -108,9 +108,11 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
             Let's build something <span className="font-display italic">extraordinary</span>
           </h2>
 
-          {/* Email button with gradient hover border ring */}
+          {/* Social button with gradient hover border ring */}
           <motion.a
-            href="mailto:hello@michaelsmith.com"
+            href="https://x.com/848686"
+            target="_blank"
+            rel="noopener noreferrer"
             whileHover={{ scale: 1.03 }}
             whileTap={{ scale: 0.98 }}
             className="group relative inline-flex items-center gap-3 rounded-full text-base sm:text-lg md:text-xl font-display italic text-text-primary bg-surface px-8 py-5 border border-white/10 cursor-pointer shadow-xl transition-all duration-300"
@@ -121,7 +123,7 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
             <span className="absolute inset-0 rounded-full bg-surface -z-20" />
 
             <span className="relative z-10 flex items-center gap-2 text-text-primary font-medium tracking-tight font-sans not-italic text-sm sm:text-base">
-              hello@michaelsmith.com
+              Connect on X (@848686)
               <ArrowUpRight className="w-4 h-4 text-muted group-hover:text-text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
             </span>
           </motion.a>
@@ -162,7 +164,7 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
 
         {/* Copyright or Back to Top */}
         <div className="flex flex-col items-center sm:items-end gap-1 font-mono text-[10px] text-muted">
-          <span>© 2026 Michael Smith. All rights reserved.</span>
+          <span>© 2026 Mohammed Almarzooq. All rights reserved.</span>
           <button
             onClick={onBackToTopClick}
             className="hover:text-text-primary transition-colors cursor-pointer mt-1 flex items-center gap-1 font-sans font-semibold tracking-wider uppercase text-[9px]"

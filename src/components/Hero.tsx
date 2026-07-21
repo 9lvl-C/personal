@@ -45,8 +45,8 @@ export default function Hero({ onSeeWorksClick }: HeroProps) {
 
       tl.fromTo(
         ".blur-in",
-        { opacity: 0, filter: "blur(10px)", y: 20 },
-        { opacity: 1, filter: "blur(0px)", y: 0, duration: 1, stagger: 0.15 },
+        { opacity: 0, y: 20 },
+        { opacity: 1, y: 0, duration: 1, stagger: 0.15 },
         0.3
       );
     }, heroRef);
@@ -95,10 +95,10 @@ export default function Hero({ onSeeWorksClick }: HeroProps) {
       {/* Premium Cyber-Security Grid & Ambient Glowing Nodes (Highly Performant) */}
       <div className="absolute inset-0 overflow-hidden -z-20 bg-[#060606] select-none pointer-events-none">
         {/* Glowing Ambient Core 1 (Cyber Blue) */}
-        <div className="absolute top-1/4 left-1/4 w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] rounded-full bg-[#4E85BF]/8 blur-[100px] animate-pulse-slow" />
+        <div className="absolute top-1/4 left-1/4 w-[50vw] h-[50vw] max-w-[500px] max-h-[500px] rounded-full bg-[radial-gradient(circle,rgba(78,133,191,0.14)_0%,transparent_70%)] animate-pulse-slow gpu-accelerated" />
         
         {/* Glowing Ambient Core 2 (Security Red) */}
-        <div className="absolute bottom-1/4 right-1/4 w-[45vw] h-[45vw] max-w-[450px] max-h-[450px] rounded-full bg-red-500/3 blur-[90px] animate-float-slow" />
+        <div className="absolute bottom-1/4 right-1/4 w-[45vw] h-[45vw] max-w-[450px] max-h-[450px] rounded-full bg-[radial-gradient(circle,rgba(239,68,68,0.08)_0%,transparent_70%)] animate-float-slow gpu-accelerated" />
         
         {/* Tech Cyber Grid Pattern */}
         <div 
