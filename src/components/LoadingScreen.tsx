@@ -80,10 +80,7 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
 
       {/* Bottom Counter and Progress */}
       <div className="flex flex-col gap-8">
-        <div className="flex items-end justify-between">
-          <div className="text-xs text-muted max-w-xs leading-relaxed hidden md:block font-body">
-            Securing digital frontiers and engineering intelligent systems at King Saud University.
-          </div>
+        <div className="flex items-end justify-end">
           <div className="text-6xl md:text-8xl lg:text-9xl font-display text-text-primary tabular-nums tracking-tighter leading-none">
             {String(count).padStart(3, "0")}
           </div>
