@@ -20,7 +20,7 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
   ];
 
   return (
-    <footer className="relative w-full bg-bg pt-16 pb-12 overflow-hidden select-none" id="footer">
+    <footer className="relative w-full bg-bg pt-6 pb-12 overflow-hidden select-none" id="footer">
       
       {/* Premium Cyber-Security Grid & Ambient Glowing Nodes (Highly Performant) */}
       <div className="absolute inset-0 overflow-hidden -z-20 bg-[#060606] select-none pointer-events-none">
@@ -59,13 +59,13 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
       </div>
 
       {/* Primary CTA / Contact Area */}
-      <div className="max-w-[1200px] mx-auto px-6 md:px-10 lg:px-16 flex flex-col items-center text-center mb-16 relative z-10">
+      <div className="max-w-[1200px] mx-auto px-6 md:px-10 lg:px-16 flex flex-col items-center text-center mb-12 relative z-10">
         <motion.div
-          initial={{ opacity: 0, y: 30 }}
+          initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8 }}
-          className="max-w-xl flex flex-col items-center gap-4"
+          className="max-w-xl flex flex-col items-center"
         >
           {/* Email button with gradient hover border ring */}
           <motion.a
@@ -84,11 +84,6 @@ export default function Footer({ onBackToTopClick }: FooterProps) {
               <ArrowUpRight className="w-4 h-4 text-muted group-hover:text-text-primary group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all duration-300" />
             </span>
           </motion.a>
-
-          {/* STATUS: CONNECTED under button */}
-          <span className="text-[10px] text-muted uppercase tracking-[0.2em] font-mono mt-2">
-            STATUS: CONNECTED
-          </span>
         </motion.div>
       </div>
 
