@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from "framer-motion";
 import LoadingScreen from "./components/LoadingScreen";
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import Footer from "./components/Footer";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 
 function SafeSpeedInsights() {
@@ -38,6 +39,10 @@ function SafeSpeedInsights() {
 export default function App() {
   const [isLoading, setIsLoading] = useState(true);
 
+  const scrollToTop = () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+  };
+
   return (
     <main className="relative min-h-screen bg-bg text-text-primary selection:bg-[#89AACC]/30 antialiased overflow-x-hidden">
       <AnimatePresence mode="wait">
@@ -72,6 +77,9 @@ export default function App() {
 
             {/* Main Landing Section */}
             <Hero />
+
+            {/* Footer Section */}
+            <Footer onBackToTopClick={scrollToTop} />
           </motion.div>
         )}
       </AnimatePresence>
