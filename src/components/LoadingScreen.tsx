@@ -56,11 +56,8 @@ export default function LoadingScreen({ onComplete }: LoadingScreenProps) {
           transition={{ duration: 0.8, ease: "easeOut" }}
           className="text-xs text-muted uppercase tracking-[0.3em] font-body"
         >
-          Mohammed Almarzooq — Portfolio
+          Mohammed Almarzooq —
         </motion.div>
-        <div className="text-[10px] text-muted uppercase tracking-[0.2em] font-mono">
-          System: Active
-        </div>
       </div>
 
       {/* Center Word Rotator */}
